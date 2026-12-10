@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #eef2f7;
+  color: #333333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  line-height: 1.6;
+}
+
+/* Khung thẻ CV 2 cột */
+.the-cv {
+  width: 860px;
+  max-width: 100%;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  overflow: hidden;
+  background-color: #ffffff;
+  box-shadow: 0 12px 32px rgba(13, 63, 122, 0.14);
+}
+
+/* Cột thông tin trái */
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 36px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Avatar chữ tròn */
+.avatar {
+  width: 110px;
+  height: 110px;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
+
+.ho-ten {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.chuc-danh {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Danh sách thông tin liên hệ căn trái */
+.lien-he {
+  list-style: none;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 13.5px;
+}
+
+.lien-he li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  word-break: break-word;
+}
+
+.bieu-tuong {
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+/* Cột nội dung phải */
+.cot-phai {
+  padding: 32px 36px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.muc-cv h3 {
+  color: #1565C0;
+  border-bottom: 2px solid #e3ebf5;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.muc-cv p {
+  font-size: 14px;
+  color: #374151;
+}
+
+/* Danh sách thẻ kỹ năng dạng viên thuốc */
+.ds-ky-nang {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background-color: #e3ebf5;
+  color: #1565C0;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Liên kết */
+.lien-ket {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lien-ket a {
+  color: #1565C0;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+.lien-ket a:hover {
+  color: #0d3f7a;
+}
