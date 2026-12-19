@@ -27,4 +27,13 @@ body {
   background-color: #ffffff;
   box-shadow: 0 12px 32px rgba(13, 63, 122, 0.14);
 }
+/* Cột thông tin trái */
+.cot-trai {
+  background: linear-gradient(180deg, #1565C0, #0d3f7a);
+  color: #FFFFFF;
+  padding: 36px 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
