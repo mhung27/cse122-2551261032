@@ -7,3 +7,8 @@
   --footer-text: #ffffff;
 }
 
+body {
+  background-color: var(--page-background);
+  color: var(--text-color);
+}
+
