@@ -136,3 +136,11 @@ button {
 button:active {
   transform: translateY(1px);
 }
+.nut-gui {
+  background-color: #0f766e;
+  color: #ffffff;
+}
+
+.nut-gui:hover {
+  background-color: #0d645d;
+}
