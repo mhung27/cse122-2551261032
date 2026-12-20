@@ -81,3 +81,17 @@ textarea {
   border-radius: 8px;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 96px;
+}
