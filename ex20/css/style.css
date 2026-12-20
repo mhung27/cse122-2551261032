@@ -122,3 +122,13 @@ main {
     transform 0.5s ease;
 }
 
+.anh[data-effect='gray'] {
+  --fx-gray: 1;
+}
+.anh[data-effect='xray'] {
+  --fx-gray: 1;
+  --fx-invert: 1;
+}
+.anh[data-effect='invert'] {
+  --fx-invert: 1;
+}
