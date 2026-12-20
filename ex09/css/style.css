@@ -138,3 +138,6 @@ body {
   text-decoration: underline;
   font-weight: 500;
 }
+.lien-ket a:hover {
+  color: #0d3f7a;
+}
