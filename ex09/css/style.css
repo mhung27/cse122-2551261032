@@ -75,3 +75,25 @@ body {
   gap: 12px;
   font-size: 13.5px;
 }
+.lien-he li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  word-break: break-word;
+}
+
+.bieu-tuong {
+  width: 16px;
+  text-align: center;
+  flex-shrink: 0;
+  opacity: 0.9;
+}
+
+/* Cột nội dung phải */
+.cot-phai {
+  padding: 32px 36px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
