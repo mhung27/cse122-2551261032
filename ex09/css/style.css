@@ -133,3 +133,8 @@ body {
   gap: 8px;
   flex-wrap: wrap;
 }
+.lien-ket a {
+  color: #1565C0;
+  text-decoration: underline;
+  font-weight: 500;
+}
