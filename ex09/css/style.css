@@ -126,3 +126,10 @@ body {
   font-size: 13px;
   font-weight: 600;
 }
+/* Liên kết */
+.lien-ket {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
