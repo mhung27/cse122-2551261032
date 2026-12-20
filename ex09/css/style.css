@@ -97,3 +97,16 @@ body {
   flex-direction: column;
   gap: 22px;
 }
+.muc-cv h3 {
+  color: #1565C0;
+  border-bottom: 2px solid #e3ebf5;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.muc-cv p {
+  font-size: 14px;
+  color: #374151;
+}
