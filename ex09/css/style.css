@@ -36,4 +36,42 @@ body {
   flex-direction: column;
   align-items: center;
 }
+/* Avatar chữ tròn */
+.avatar {
+  width: 110px;
+  height: 110px;
+  background-color: #FFFFFF;
+  color: #1565C0;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 18px;
+}
 
+.ho-ten {
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 4px;
+}
+.chuc-danh {
+  font-size: 13.5px;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Danh sách thông tin liên hệ căn trái */
+.lien-he {
+  list-style: none;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 13.5px;
+}
