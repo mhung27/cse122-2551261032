@@ -95,3 +95,24 @@ textarea {
   resize: vertical;
   min-height: 96px;
 }
+.hang-dong-y {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 2px;
+}
+
+.hang-dong-y input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #0f766e;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.hang-dong-y label {
+  font-weight: 400;
+  color: #334155;
+  cursor: pointer;
+  user-select: none;
+}
