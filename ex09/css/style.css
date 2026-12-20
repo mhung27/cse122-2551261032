@@ -110,3 +110,19 @@ body {
   font-size: 14px;
   color: #374151;
 }
+/* Danh sách thẻ kỹ năng dạng viên thuốc */
+.ds-ky-nang {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  background-color: #e3ebf5;
+  color: #1565C0;
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+}
