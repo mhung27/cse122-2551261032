@@ -81,3 +81,15 @@ body {
   font-weight: 700;
   margin-bottom: 8px;
 }
+.tieu-de-muc::before {
+  font-weight: 400;
+}
+
+.noi-dung ul {
+  padding-left: 20px;
+  margin-bottom: 18px;
+}
+
+.noi-dung li {
+  margin-bottom: 6px;
+}
