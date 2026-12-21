@@ -37,3 +37,9 @@ h1 {
     2px 2px 4px rgba(0, 0, 0, 0.25);
 }
 
+.noi-dung {
+  padding: 20px;
+  border: 2px dashed #e07b00;
+  border-radius: 8px;
+}
+
