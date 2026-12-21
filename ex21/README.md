@@ -38,3 +38,20 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
 
+## Tệp chính
+
+- `index.html`: cấu trúc trang hệ thống bài tập Lập trình Web.
+- `css/style.css`: định dạng giao diện và bố cục trang.
+- `images/`: chứa logo (`LogoTT.gif`), nền banner (`Nen_banner.jpg`) và ảnh quảng cáo (`Qcao01.gif`, `Qcao02.gif`).
+
+## Nguồn ảnh
+
+- `images/LogoTT.gif`: [Flaticon Animated Icons](https://cdn-icons-gif.flaticon.com/14447/14447657.gif)
+- `images/Nen_banner.jpg`: [iStock](https://media.istockphoto.com/id/1395283934/vector/seamless-background-pattern-from-geometric-shapes-the-pattern-is-evenly-filled-with-black.jpg)
+- `images/Qcao01.gif`: [Kraft GIF](https://vptaylo.wordpress.com/wp-content/uploads/2014/11/kraft-gif.gif)
+- `images/Qcao02.gif`: [Neiman Marcus GIF](https://mailbakery.s3.amazonaws.com/wp-content/uploads/2015/06/26160320/neiman_marcus.gif)
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
