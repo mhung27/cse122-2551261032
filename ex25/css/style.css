@@ -12,3 +12,7 @@ body {
   color: var(--text-color);
 }
 
+.navbar {
+  background-color: var(--primary-color);
+}
+
