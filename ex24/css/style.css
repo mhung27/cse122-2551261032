@@ -88,3 +88,24 @@ body {
   margin-top: 12px;
 }
 
+.plan:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hot);
+}
+
+.price {
+  margin: 6px 0 18px;
+  color: var(--color-price-text);
+}
+
+.price strong {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.price span {
+  font-size: 14px;
+  color: var(--color-price-unit);
+  margin-left: 4px;
+}
+
