@@ -202,3 +202,16 @@ main {
   color: var(--color-accent-text);
 }
 
+@media (max-width: 600px) {
+  .dau-trang h1 {
+    font-size: 1.25rem;
+  }
+  .chu-nghe-thuat {
+    font-size: 1.5rem;
+  }
+  .thanh-nut button {
+    padding: 0.4rem 0.7rem;
+    font-size: 0.85rem;
+  }
+}
+
