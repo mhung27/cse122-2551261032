@@ -19,3 +19,22 @@ Trang giao diện hệ thống bài tập Lập trình Web với banner, logo, c
 - **Hiệu ứng & nền**: Menu dùng `linear-gradient` từ `#C62828` đến `#8E0000`; banner dùng ảnh nền `Nen_banner.jpg` (`center / cover no-repeat`) kết hợp `background-blend-mode: multiply` để giữ nền đỏ `#C62828`.
 - **Media query (`max-width: 768px`)**: Gộp bố cục về 1 cột trên màn hình nhỏ.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
+
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy bằng web server cục bộ (cần Python 3):** Chạy lệnh sau tại thư mục gốc repository:
+
+  ```bash
+  python -m http.server 8000
+  # mở http://localhost:8000/ex21/
+  ```
+
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang.
+
