@@ -36,3 +36,18 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang. Nhấn các nút bên dưới ảnh để đổi hiệu ứng.
 
+## Tệp chính
+
+- `index.html`: cấu trúc trang minh họa hiệu ứng ảnh CSS3.
+- `css/style.css`: định dạng giao diện và các hiệu ứng CSS3 cho ảnh.
+- `js/script.js`: xử lý tương tác hiệu ứng trên trang.
+- `images/hoahong.gif`: hình ảnh hoa hồng dùng để minh họa hiệu ứng.
+
+## Nguồn ảnh
+
+- `hoahong.gif`: ảnh hoa hồng động do đề bài cung cấp.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
