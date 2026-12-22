@@ -135,3 +135,18 @@ body {
   filter: brightness(0.95);
 }
 
+.btn-primary {
+  background: var(--color-primary);
+  color: var(--color-primary-text);
+}
+
+.plan.hot {
+  border: 2px solid var(--color-primary);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hot);
+}
+
+.plan.hot:hover {
+  transform: translateY(-16px);
+}
+
