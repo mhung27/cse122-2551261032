@@ -8,3 +8,12 @@ Trang bài viết giới thiệu về vẻ đẹp đồi cát Mũi Né, khí h�
 
 ![Ảnh minh họa](images/page_illustration.png)
 
+## Kỹ thuật đã dùng
+
+- **CSS Grid (`.bai-viet`, `grid-template-columns: 300px 1fr`, `gap: 28px`)**: Đặt ảnh đồi cát bên trái (cột 300px) và tiêu đề cùng khung nội dung bên phải.
+- **Ảnh bo góc và bóng đổ (`.bai-viet img`)**: Ảnh `muine.jpg` rộng 100%, bo góc 8px, `box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2)`.
+- **`text-shadow` nhiều lớp**: Tạo bóng nổi khối cho tiêu đề `h1` màu vàng đồng `#C9A227`, cỡ 28px.
+- **Khung viền nét đứt (`.noi-dung`)**: Viền `2px dashed #E07B00`, bo góc 8px, `padding: 20px` cho hai đoạn văn.
+- **Từ khóa địa danh (`.nhan-do`)**: Làm nổi bật `Phan Thiết` và `Hòn Rơm` bằng màu đỏ `#C62828`, `font-weight: 700`.
+- **Media query (`max-width: 768px`)**: Chuyển bố cục về 1 cột trên màn hình nhỏ.
+
