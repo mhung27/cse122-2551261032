@@ -71,3 +71,24 @@ body {
     align-items: center;
     font-size: 15px;
 }
+#form-lich input {
+    width: 64px;
+    margin-top: 4px;
+    padding: 6px;
+    text-align: center;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--input-background);
+    color: var(--text-color);
+}
+#form-lich button {
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    background: #546E7A;
+    color: #fff;
+    cursor: pointer;
+}
+#form-lich button:hover { 
+    background:#37474F; 
+}
