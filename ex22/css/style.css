@@ -115,3 +115,20 @@ code {
     opacity: 0.8;
 }
 
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+    .the {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
