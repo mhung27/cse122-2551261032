@@ -84,3 +84,13 @@ h1 span {
   margin-bottom: 8px;
 }
 
+.hop-phu ul {
+  columns: 2;
+  column-gap: 32px;
+  padding-left: 20px;
+}
+
+.hop-phu li {
+  break-inside: avoid;
+}
+
