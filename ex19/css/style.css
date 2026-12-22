@@ -58,3 +58,13 @@ h1 {
   font-weight: 700;
 }
 
+@media (max-width: 768px) {
+  .bai-viet {
+    grid-template-columns: 1fr;
+  }
+
+  .bai-viet img {
+    grid-row: auto;
+  }
+}
+
