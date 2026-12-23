@@ -38,3 +38,12 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem bảng giá.
 
+## Tệp chính
+
+- `index.html`: cấu trúc bảng giá khoá học.
+- `css/style.css`: định dạng giao diện và bố cục các gói khoá học.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
