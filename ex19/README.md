@@ -36,3 +36,17 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang bài viết.
 
+## Tệp chính
+
+- `index.html`: cấu trúc bài viết và hình ảnh minh họa đồi cát Mũi Né.
+- `css/style.css`: giao diện, bố cục trang và định dạng văn bản.
+- `images/muine.jpg`: hình ảnh minh họa đồi cát Mũi Né.
+
+## Nguồn ảnh
+
+- `muine.jpg`: [kkday.com](https://www.kkday.com/vi/blog/wp-content/uploads/0sm6ao7xebt1693753714201.jpg)
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
