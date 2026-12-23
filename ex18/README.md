@@ -35,3 +35,18 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
   ```
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang bài viết.
+
+## Tệp chính
+
+- `index.html`: cấu trúc bài viết, hình ảnh minh họa và danh sách món ngon miền Nam.
+- `css/style.css`: giao diện, bố cục bài viết và phần danh sách bên cạnh.
+- `images/Diendien.jpg`: hình ảnh minh họa bông điên điển.
+
+## Nguồn ảnh
+
+- `Diendien.jpg`: [trucvufarm.com.vn](https://trucvufarm.com.vn/wp-content/uploads/2025/10/hat-giong-bong-dien-dien-mien-tay-sesbania-aculata-1-jpg-201812022234517A0DizDnkw.jpg)
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
