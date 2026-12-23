@@ -14,3 +14,22 @@ function showGreeting() {
     else greeting = "Chào buổi tối!";
     document.getElementById("loi-chao").textContent = greeting;
 }
+function printCalendar(day, month, year) {
+    const date = new Date(year, month - 1, day);
+
+    const isValidDate =
+        date.getFullYear() === year &&
+        date.getMonth() === month - 1 &&
+        date.getDate() === day;
+
+    if (!isValidDate) {
+        errorMessage.textContent = "Ngày không tồn tại, nhập lại!";
+        return;
+    }
+    errorMessage.textContent = "";
+
+    document.querySelector(".nam").textContent = year;
+    document.querySelector(".thang").textContent = "Tháng " + month;
+    document.querySelector(".ngay").textContent = day;
+    document.querySelector(".thu").textContent = weekdayFormatter.format(date);
+}
