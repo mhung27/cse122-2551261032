@@ -19,3 +19,22 @@ Trang hiển thị bảng giá các khoá học với bố cục thẻ so sánh 
 - **Responsive**: Dưới `768px`, lưới chuyển thành 1 cột và bỏ `translateY` của gói Pro.
 - **Chế độ tối**: Hỗ trợ `prefers-color-scheme: dark` bằng cách đổi giá trị các biến CSS trong `:root`.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
+
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy bằng web server cục bộ (cần Python 3):** Chạy lệnh sau tại thư mục gốc repository:
+
+  ```bash
+  python -m http.server 8000
+  # mở http://localhost:8000/ex24/
+  ```
+
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem bảng giá.
+
