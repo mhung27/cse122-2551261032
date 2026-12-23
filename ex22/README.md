@@ -34,3 +34,13 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem và thử chuyển đổi theme.
 
+## Tệp chính
+
+- `index.html`: cấu trúc trang giới thiệu chế độ Tối / Sáng.
+- `css/style.css`: định nghĩa biến CSS và hiệu ứng chuyển màu mượt giữa hai chế độ.
+- `js/script.js`: xử lý chuyển đổi giữa chế độ Tối và Sáng.
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
