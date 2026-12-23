@@ -17,3 +17,22 @@ Trang bài viết giới thiệu về vẻ đẹp đồi cát Mũi Né, khí h�
 - **Từ khóa địa danh (`.nhan-do`)**: Làm nổi bật `Phan Thiết` và `Hòn Rơm` bằng màu đỏ `#C62828`, `font-weight: 700`.
 - **Media query (`max-width: 768px`)**: Chuyển bố cục về 1 cột trên màn hình nhỏ.
 
+## Cài đặt
+
+Không cần cài đặt thư viện hay công cụ build. Để chạy trang và tự động tải lại khi chỉnh sửa:
+
+1. Mở thư mục bài tập bằng Visual Studio Code.
+2. Cài đặt extension **Live Server** (tác giả: _Ritwick Dey_) từ mục Extensions (`Ctrl + Shift + X`).
+
+## Cách sử dụng
+
+- **Chạy bằng Live Server (khuyên dùng):** Mở `index.html`, nhấn **Go Live** ở góc dưới bên phải VS Code hoặc chuột phải vào file và chọn **Open with Live Server**.
+- **Chạy bằng web server cục bộ (cần Python 3):** Chạy lệnh sau tại thư mục gốc repository:
+
+  ```bash
+  python -m http.server 8000
+  # mở http://localhost:8000/ex19/
+  ```
+
+- **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem trang bài viết.
+
