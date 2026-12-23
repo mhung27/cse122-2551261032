@@ -1,0 +1,10 @@
+:root {
+  color-scheme: light dark;
+  --page-bg: #f6f7f9;
+  --card-bg: #ffffff;
+  --text-color: #1f2328;
+  --border-color: #d0d5dd;
+  --primary-color: #00a857;
+  --on-primary-color: #ffffff;
+}
+
