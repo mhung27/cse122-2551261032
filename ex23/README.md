@@ -34,3 +34,22 @@ Không cần cài đặt thư viện hay công cụ build. Để chạy trang v�
 
 - **Mở trực tiếp:** Mở `index.html` bằng trình duyệt để xem thư viện ảnh.
 
+## Tệp chính
+
+- `index.html`: cấu trúc thư viện ảnh.
+- `css/style.css`: bố cục lưới ảnh và hiệu ứng hover CSS.
+- `images/`: bộ ảnh các địa danh Việt Nam (`1-vinh-ha-long.jpg` đến `6-phong-nha.jpg`).
+
+## Nguồn ảnh
+
+- `images/1-vinh-ha-long.jpg`: [Vịnh Hạ Long](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYnvA3eSYdEnDgGXoeykNg8FM56gjIzlbZxoj-j9RfyKFWYXVvplhXrgrN&s=10)
+- `images/2-son-doong.jpg`: [Hang Sơn Đoòng](https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/482754gfB/anh-mo-ta.png)
+- `images/3-thac-ban-gioc.jpg`: [Thác Bản Giốc](https://booking.pystravel.vn/uploads/posts/avatar/1691666247.jpg)
+- `images/4-fansipan.jpg`: [Fansipan](https://media-cdn-v2.laodong.vn/storage/newsportal/2020/1/9/777607/Dinh-Fansipan---Anh-.jpg)
+- `images/5-mekong.jpg`: [Đồng bằng sông Cửu Long](https://media-cdn-v2.laodong.vn/storage/newsportal/2019/3/27/665249/289F35be665528403c7a.jpg)
+- `images/6-phong-nha.jpg`: [Động Phong Nha](https://bangghim.com/images/1395136129.jpg)
+
+## Tác giả
+
+- **Mã sinh viên:** `2551261032`
+- **GitHub:** [mhung27/cse122-2551261032](https://github.com/mhung27/cse122-2551261032)
