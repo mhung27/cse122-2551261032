@@ -8,3 +8,16 @@
   --on-primary-color: #ffffff;
 }
 
+body {
+  background-color: var(--page-bg);
+  color: var(--text-color);
+}
+
+.club-card {
+  max-width: 720px;
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border-color: var(--border-color);
+  overflow: hidden;
+}
+
