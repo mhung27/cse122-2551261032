@@ -31,3 +31,50 @@ body {
   width: min(100%, 760px);
   padding: var(--spacing);
 }
+.dong-ho {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 40px var(--spacing);
+  background: var(--bg-clock);
+  border-radius: var(--border-radius);
+}
+
+.dong-ho img {
+  width: var(--digit-size);
+  height: auto;
+}
+
+.dong-ho .hai-cham {
+  width: var(--colon-size);
+  transition: opacity 0.1s;
+}
+
+.hai-cham.an {
+  opacity: 0;
+}
+
+.loi-chao {
+  margin: 40px auto 16px;
+  padding: 24px;
+  max-width: 85%;
+  text-align: center;
+  background: var(--bg-card);
+  border-radius: var(--border-radius);
+}
+
+.loi-chao p {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: var(--greeting-size);
+  color: var(--color-greeting);
+}
+
+.chi-doc-man-hinh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
