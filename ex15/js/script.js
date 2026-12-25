@@ -118,4 +118,104 @@
     }
     capNhat();
   }
-  
+  function themNgoac(ky) {
+    const soMo = (bieuThuc.match(/\(/g) || []).length;
+    const soDong = (bieuThuc.match(/\)/g) || []).length;
+    const cuoi = bieuThuc.slice(-1);
+    const cuoiLaSo = /[\d)%]/.test(cuoi);
+    const sauToanTu = cuoi === '' || TOAN_TU.includes(cuoi) || cuoi === '(';
+
+    if (daTinh) {
+      if (ky === '(') {
+        bieuThuc = '';
+        daTinh = false;
+      } else {
+        return;
+      }
+    }
+
+    const mo = soMo > soDong;
+
+    if (ky === '(') {
+      if (!sauToanTu) return;
+      bieuThuc += '(';
+    } else if (ky === ')') {
+      if (!mo || !cuoiLaSo) return;
+      bieuThuc += ')';
+    } else if (mo && cuoiLaSo) {
+      bieuThuc += ')';
+    } else if (sauToanTu) {
+      bieuThuc += '(';
+    } else {
+      return;
+    }
+    capNhat();
+  }
+
+  function xoaHet() {
+    bieuThuc = '';
+    daTinh = false;
+    capNhat();
+  }
+
+  function xoaMotKyTu() {
+    bieuThuc = bieuThuc.slice(0, -1);
+    daTinh = false;
+    capNhat();
+  }
+
+  function bang() {
+    if (bieuThuc === '') return;
+    try {
+      const kq = String(tinh(bieuThuc));
+      phepTinhEl.textContent = bieuThuc + ' =';
+      ketQuaEl.textContent = kq;
+      bieuThuc = kq;
+      daTinh = true;
+      capNhatNutNgoac();
+    } catch {
+      phepTinhEl.textContent = bieuThuc + ' =';
+      ketQuaEl.textContent = 'Lỗi';
+      bieuThuc = '';
+      daTinh = false;
+      capNhatNutNgoac();
+    }
+  }
+
+  banPhim.addEventListener('click', (e) => {
+    const nut = e.target.closest('button');
+    if (!nut) return;
+
+    const { phim, hanhDong } = nut.dataset;
+    if (phim) themKyTu(phim);
+    else if (hanhDong === 'xoa') xoaHet();
+    else if (hanhDong === 'ngoac') themNgoac();
+    else if (hanhDong === 'bang') bang();
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+    const k = e.key;
+    const doiToanTu = { '*': '×', '/': '÷', '-': '−' };
+
+    if (/^[0-9.]$/.test(k) || k === '+' || k === '%') {
+      themKyTu(k);
+    } else if (doiToanTu[k]) {
+      e.preventDefault();
+      themKyTu(doiToanTu[k]);
+    } else if (k === '(' || k === ')') {
+      themNgoac(k);
+    } else if (k === 'Enter' || k === '=') {
+      e.preventDefault();
+      bang();
+    } else if (k === 'Backspace') {
+      e.preventDefault();
+      xoaMotKyTu();
+    } else if (k === 'Escape' || k.toLowerCase() === 'c') {
+      xoaHet();
+    }
+  });
+
+  capNhat();
+})();
