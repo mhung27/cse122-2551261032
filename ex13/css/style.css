@@ -17,6 +17,7 @@
   margin: 0;
   padding: 0;
 }
+
 body {
   min-height: 100vh;
   display: flex;
@@ -31,6 +32,7 @@ body {
   width: min(100%, 760px);
   padding: var(--spacing);
 }
+
 .dong-ho {
   display: flex;
   justify-content: center;
@@ -78,6 +80,7 @@ body {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
 @media (max-width: 600px) {
   :root {
     --digit-size: 28px;
