@@ -11,3 +11,15 @@
 * {
   box-sizing: border-box;
 }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page-bg);
+  color: var(--text-color);
+}
+
+.trang {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--page-bg);
+}
