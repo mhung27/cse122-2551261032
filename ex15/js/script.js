@@ -21,7 +21,7 @@
 
     let i = 0;
 
-    function congTru() {
+  function congTru() {
       let v = nhanChia();
       while (tokens[i] === '+' || tokens[i] === '−') {
         const op = tokens[i++];
@@ -30,7 +30,7 @@
       }
       return v;
     }
-    function nhanChia() {
+  function nhanChia() {
       let v = dau();
       while (tokens[i] === '×' || tokens[i] === '÷') {
         const op = tokens[i++];
@@ -40,3 +40,82 @@
       }
       return v;
     }
+  function nguyenTo() {
+      const t = tokens[i++];
+      if (t === '(') {
+        const v = congTru();
+        if (tokens[i++] !== ')') throw new Error('Thiếu ngoặc');
+        return v;
+      }
+      const n = parseFloat(t);
+      if (isNaN(n)) throw new Error('Không phải số');
+      return n;
+    }
+
+    const kq = congTru();
+    if (i !== tokens.length) throw new Error('Biểu thức sai');
+    if (!isFinite(kq)) throw new Error('Kết quả vô cực');
+
+    return Number(kq.toFixed(10));
+  }
+  function ngoacTiepTheo() {
+    if (daTinh) return '';
+    const soMo = (bieuThuc.match(/\(/g) || []).length;
+    const soDong = (bieuThuc.match(/\)/g) || []).length;
+    const cuoi = bieuThuc.slice(-1);
+    const cuoiLaSo = /[\d)%]/.test(cuoi);
+    const sauToanTu = cuoi === '' || TOAN_TU.includes(cuoi) || cuoi === '(';
+    if (soMo > soDong && cuoiLaSo) return ')';
+    if (sauToanTu) return '(';
+    return '';
+  }
+
+  function capNhatNutNgoac() {
+    if (!nutNgoac) return;
+    const tiep = ngoacTiepTheo();
+    nutNgoac.textContent = tiep || '( )';
+    nutNgoac.setAttribute('aria-label', tiep ? 'Thêm dấu ' + tiep : 'Dấu ngoặc');
+  }
+
+  function capNhat() {
+    phepTinhEl.textContent = bieuThuc;
+    capNhatNutNgoac();
+    if (bieuThuc === '') {
+      ketQuaEl.textContent = '0';
+      return;
+    }
+    try {
+      ketQuaEl.textContent = tinh(bieuThuc);
+    } catch {
+      ketQuaEl.textContent = '';
+    }
+  }
+  function themKyTu(ky) {
+    const cuoi = bieuThuc.slice(-1);
+    const laToanTu = TOAN_TU.includes(ky);
+
+    if (daTinh) {
+      if (!laToanTu && ky !== '%') bieuThuc = '';
+      daTinh = false;
+    }
+
+    const sauKetQua = /[)%]/.test(bieuThuc.slice(-1));
+
+    if (laToanTu && TOAN_TU.includes(cuoi)) {
+      bieuThuc = bieuThuc.slice(0, -1) + ky;
+    } else if (laToanTu && bieuThuc === '') {
+      if (ky === '−') bieuThuc = ky;
+    } else if (sauKetQua && !laToanTu) {
+      // Không cho thêm số, dấu chấm hoặc "(" ngay sau ")" hoặc "%".
+      return;
+    } else if (ky === '%' && (cuoi === '' || TOAN_TU.includes(cuoi) || cuoi === '(')) {
+      return;
+    } else if (ky === '.') {
+      const soHienTai = bieuThuc.match(/[\d.]*$/)[0];
+      if (!soHienTai.includes('.')) bieuThuc += soHienTai === '' ? '0.' : '.';
+    } else {
+      bieuThuc += ky;
+    }
+    capNhat();
+  }
+  
