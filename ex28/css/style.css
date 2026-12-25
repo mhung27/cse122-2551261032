@@ -10,3 +10,14 @@
   --indicator: #ffffff;
 }
 
+body.bg-1 {
+  background-color: var(--page-bg);
+  color: var(--text);
+}
+
+.container.page {
+  max-width: 900px;
+}
+h1.fg-primary {
+  color: var(--primary);
+}
