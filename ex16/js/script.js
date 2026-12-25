@@ -85,7 +85,82 @@
         oNhap.classList.toggle("loi", coLoi);
         oNhap.setAttribute("aria-invalid", String(coLoi));
     }
-    
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const ten = oNhap.value.trim();
+        if (ten === "") {
+            datTrangThaiLoi(true);
+            oNhap.focus();
+            return;
+        }
+        datTrangThaiLoi(false);
+
+        const viec = { id: Date.now(), ten: ten, done: false };
+        congViec.push(viec);
+        danhSach.appendChild(taoPhanTu(viec));
+        luuDuLieu();
+        capNhatGiaoDien();
+
+        oNhap.value = "";
+        oNhap.focus();
+    });
+
+    oNhap.addEventListener("input", () => {
+        if (oNhap.value.trim() !== "") datTrangThaiLoi(false);
+    });
+
+    function doiTrangThai(li) {
+        const viec = timViec(Number(li.dataset.id));
+        if (!viec) return;
+        viec.done = !viec.done;
+        li.classList.toggle("done", viec.done);
+        const oKiem = li.querySelector(".o-kiem");
+        if (oKiem) oKiem.setAttribute("aria-checked", String(viec.done));
+        luuDuLieu();
+        capNhatGiaoDien();
+    }
+
+    function xoaViec(li) {
+        const id = Number(li.dataset.id);
+        const dangFocus = li.contains(document.activeElement);
+        const viTri = Array.from(danhSach.children).indexOf(li);
+
+        congViec = congViec.filter((v) => v.id !== id);
+        li.remove();
+        luuDuLieu();
+        capNhatGiaoDien();
+
+        if (dangFocus) {
+            const mucKe = danhSach.children[Math.min(viTri, danhSach.children.length - 1)];
+            const dich = mucKe ? mucKe.querySelector(".o-kiem") : oNhap;
+            if (dich) dich.focus();
+        }
+    }
+
+    danhSach.addEventListener("click", (e) => {
+        const li = e.target.closest("li");
+        if (!li) return;
+
+        if (e.target.closest(".nut-xoa")) {
+            xoaViec(li);
+        } else {
+            doiTrangThai(li);
+        }
+    });
+
+    danhSach.addEventListener("keydown", (e) => {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        const oKiem = e.target.closest(".o-kiem");
+        if (!oKiem) return;
+        e.preventDefault();
+
+        const li = oKiem.closest("li");
+        if (li) doiTrangThai(li);
+    });
+
+    render();
+})();
 
 
 
