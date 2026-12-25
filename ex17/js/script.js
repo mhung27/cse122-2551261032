@@ -47,3 +47,78 @@
         if (giaTri !== matkhau.value) return "Mật khẩu xác nhận không khớp";
         return "";
     }
+
+    function datTrungTinh(input) {
+        const tb = document.getElementById("tb-" + input.id);
+        input.classList.remove("loi", "ok");
+        input.removeAttribute("aria-invalid");
+        if (tb) {
+            tb.className = "tb";
+            tb.textContent = "";
+        }
+    }
+
+    function hienThiKetQua(input, hamKiemTra) {
+        const tb = document.getElementById("tb-" + input.id);
+        if (!tb) return false;
+
+        const loi = hamKiemTra(input.value);
+
+        if (loi) {
+            input.classList.add("loi");
+            input.classList.remove("ok");
+            input.setAttribute("aria-invalid", "true");
+            tb.className = "tb loi";
+            tb.textContent = "✗ " + loi;
+            return false;
+        }
+
+        input.classList.add("ok");
+        input.classList.remove("loi");
+        input.setAttribute("aria-invalid", "false");
+        tb.className = "tb ok";
+        tb.textContent = "✓ Hợp lệ";
+        return true;
+    }
+
+    function anThongBao() {
+        if (!thongBao) return;
+        thongBao.hidden = true;
+        thongBao.textContent = "";
+    }
+
+    function xuLyNhap(input, hamKiemTra) {
+        anThongBao();
+        if (daGui || daCham[input.id]) {
+            hienThiKetQua(input, hamKiemTra);
+        } else {
+            datTrungTinh(input);
+        }
+    }
+
+    hoten.addEventListener("input", () => xuLyNhap(hoten, kiemTraHoTen));
+    email.addEventListener("input", () => xuLyNhap(email, kiemTraEmail));
+    matkhau.addEventListener("input", () => {
+        xuLyNhap(matkhau, kiemTraMatKhau);
+        if (daGui || daCham.xacnhan) {
+            hienThiKetQua(xacnhan, kiemTraXacNhan);
+        } else {
+            datTrungTinh(xacnhan);
+        }
+    });
+    xacnhan.addEventListener("input", () => xuLyNhap(xacnhan, kiemTraXacNhan));
+
+    const cacTruong = [
+        { input: hoten, kiemTra: kiemTraHoTen },
+        { input: email, kiemTra: kiemTraEmail },
+        { input: matkhau, kiemTra: kiemTraMatKhau },
+        { input: xacnhan, kiemTra: kiemTraXacNhan },
+    ];
+
+    cacTruong.forEach(({ input, kiemTra }) => {
+        input.addEventListener("blur", () => {
+            daCham[input.id] = true;
+            hienThiKetQua(input, kiemTra);
+        });
+    });
+
