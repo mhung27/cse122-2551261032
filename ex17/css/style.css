@@ -1,0 +1,18 @@
+:root {
+  --bg-page: #fff7ed;
+  --bg-card: #ffffff;
+  --border-card: #fed7aa;
+  --primary-color: #c2410c;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --bg-input: #ffffff;
+  --border-input: #cbd5e1;
+  --red: #dc2626;
+  --bg-red: #fef2f2;
+  --green: #16a34a;
+  --bg-green: #f0fdf4;
+}
+
+* {
+  box-sizing: border-box;
+}
