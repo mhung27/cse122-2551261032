@@ -15,3 +15,6 @@ form.addEventListener('submit', function (e) {
   ketQua.classList.remove('d-none');
 });
 
+form.addEventListener('reset', function () {
+  ketQua.classList.add('d-none');
+});
