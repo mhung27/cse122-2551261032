@@ -30,3 +30,20 @@ h1.fg-primary {
   object-fit: cover;
 }
 
+.carousel-item > figcaption {
+  max-width: calc(100% - 2rem);
+}
+
+figcaption h5 {
+  margin-bottom: 0.25rem;
+}
+
+.nav-pills .nav-link {
+  color: var(--text);
+  border-radius: 999px;
+}
+.nav-pills .nav-link.active {
+  background: var(--accent);
+  color: var(--on-accent);
+}
+
