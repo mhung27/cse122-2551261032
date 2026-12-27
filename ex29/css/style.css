@@ -79,3 +79,14 @@ body {
   opacity: 0.6;
 }
 
+@media (max-width: 576px) {
+  .card-body {
+    padding: 1rem !important;
+  }
+  header {
+    flex-direction: column;
+    gap: 0.75rem;
+    text-align: center;
+  }
+}
+
